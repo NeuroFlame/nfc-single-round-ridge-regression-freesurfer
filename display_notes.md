@@ -22,8 +22,6 @@ This computation performs a ridge regression on datasets given in .csv format fr
  "Lambda": 1,
  "IgnoreSubjectsWithMissingData": true,
  "StrictTypeChecking": false,
- "user_name": "Dr. Jane Smith",
- "user_id": "user-42",
  "log_level": "info"
 }
 ```
@@ -37,8 +35,6 @@ This computation performs a ridge regression on datasets given in .csv format fr
 | `Lambda` | `float` | This parameter is the penalty weight applied to all variables in the model during regression. If 0, perform simple linear regression; otherwise perform ridge regression. | any non-negative number | 0 | ❌ false |
 | `IgnoreSubjectsWithMissingData` | `boolean` | This parameter lets the computation owner to decide how to handle if the data has missing or empty values. | true or false | false | ❌ false |
 | `StrictTypeChecking` | `boolean` | When true, rejects rows where the raw cell value is not already the declared column type (e.g. a boolean in a float column). When false (default), only rejects values that cannot be coerced to the target type at all. | true or false | false | ❌ false |
-| `user_name` | `string` | Optional display name shown in the styled HTML report. | text | - | ❌ false |
-| `user_id` | `string` | Optional user identifier shown in the styled HTML report. | text | - | ❌ false |
 | `log_level` | `string` | Minimum site log level. | debug, info, warning, error, critical | info | ❌ false |
 
 The platform may also provide `site_id_name_map`. It maps stable provisioning

@@ -67,8 +67,6 @@ def _p_style(p):
 def generate_report_html(
     results: List[Dict[str, Any]],
     computation_parameters: Dict[str, Any],
-    user_name: str = None,
-    user_id: str = None,
 ) -> str:
     """Generate a complete HTML report from aggregated ridge results.
 
@@ -88,8 +86,6 @@ def generate_report_html(
             solid_map,
             bg_map,
             txt_map,
-            user_name,
-            user_id,
         )
         + _build_summary_section(results, all_sites, solid_map, bg_map, txt_map)
         + _build_coefficients_section(results, all_sites, solid_map, bg_map, txt_map)
@@ -117,8 +113,6 @@ def _build_header(
     solid_map,
     bg_map,
     txt_map,
-    user_name=None,
-    user_id=None,
 ):
     n_sites = len(all_sites)
     n_rois = len(rois)
