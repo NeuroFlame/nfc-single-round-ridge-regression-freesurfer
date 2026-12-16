@@ -121,18 +121,15 @@ Both files must follow a consistent format, though the specific covariates and d
     "Lambda": 1,
     "IgnoreSubjectsWithMissingData": false,
     "StrictTypeChecking": false,
-    "user_name": "Dr. Jane Smith",
-    "user_id": "user-42",
     "log_level": "info"
    }
    ```
 
 `Dependents` and `Covariates` are required. `Lambda`,
 `IgnoreSubjectsWithMissingData`, and `StrictTypeChecking` are optional.
-`user_name` and `user_id` add report attribution, while `log_level` controls the
-site logger. The platform may also supply `site_id_name_map`; when present, its
-mapped display names are used in JSON, CSV filenames, and the HTML
-report. Site results are keyed by name, so their arrival order does not affect
+`log_level` controls the site logger. The platform may also supply
+`site_id_name_map`; when present, its mapped display names are used in JSON,
+CSV filenames, and the HTML report. Site results are keyed by name, so their arrival order does not affect
 storage or output labeling.
 
 - **Output files: `global_regression_result.json`, `index.html`, `global_stats.csv`, `local_stats_{site_name}.csv`, and `{site_id}.log`**

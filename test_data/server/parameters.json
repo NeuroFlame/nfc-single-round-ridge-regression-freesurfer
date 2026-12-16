@@ -10,7 +10,5 @@
     },
     "Lambda": 1,
     "IgnoreSubjectsWithMissingData": true,
-    "StrictTypeChecking": false,
-    "user_name": "Dr. Jane Smith",
-    "user_id": "user-42"
+    "StrictTypeChecking": false
 }

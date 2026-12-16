@@ -25,8 +25,6 @@ def build_output_payloads(final_results: FinalResults, parameters=None):
         "index.html": generate_report_html(
             copy.deepcopy(payload),
             parameters,
-            user_name=parameters.get("user_name"),
-            user_id=parameters.get("user_id"),
         ),
     }
     return outputs
